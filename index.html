@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NEXUS | Resort Collection India</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="marquee">
+    <div class="marquee-content">
+      <span>THE RESORT 2024 COLLECTION IS NOW AVAILABLE. COMPLIMENTARY SHIPPING ACROSS INDIA ON ALL ORDERS.</span>
+    </div>
+  </div>
+
+  <nav class="navbar">
+    <div class="nav-left">
+      <a href="#" class="nav-link" data-target="home">Home</a>
+      
+      <div class="dropdown-trigger">
+        <a href="#" class="nav-link" data-target="shop" id="shop-main-link">Shop</a>
+        <div class="mega-menu">
+          <div class="menu-col promo-col">
+            <h4>Featured</h4>
+            <a href="#" class="filter-link highlight" data-cat="promo" data-sub="new">New Arrivals</a>
+            <a href="#" class="filter-link" data-cat="promo" data-sub="70off">Archive Sale</a>
+          </div>
+          <div class="menu-col">
+            <h4>Womenswear</h4>
+            <a href="#" class="filter-link" data-cat="ladies" data-sub="clothing">Ready-to-Wear</a>
+            <a href="#" class="filter-link" data-cat="ladies" data-sub="shoes">Footwear</a>
+            <a href="#" class="filter-link" data-cat="ladies" data-sub="lingerie">Intimates</a>
+            <a href="#" class="filter-link" data-cat="ladies" data-sub="accessories">Leather Goods</a>
+          </div>
+          <div class="menu-col">
+            <h4>Menswear</h4>
+            <a href="#" class="filter-link" data-cat="men" data-sub="clothing">Ready-to-Wear</a>
+            <a href="#" class="filter-link" data-cat="men" data-sub="shoes">Footwear</a>
+            <a href="#" class="filter-link" data-cat="men" data-sub="accessories">Accessories</a>
+          </div>
+          <div class="menu-col">
+            <h4>Maison & Beauty</h4>
+            <a href="#" class="filter-link" data-cat="home" data-sub="all">Home Decor</a>
+            <a href="#" class="filter-link" data-cat="beauty" data-sub="all">Fragrance & Beauty</a>
+          </div>
+          <div class="menu-image">
+            <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=500&q=80" alt="Resort Campaign">
+            <p>Explore The Campaign</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="logo">
+      <a href="#" data-target="home">N E X U S</a>
+    </div>
+    
+    <div class="nav-right">
+      <button id="auth-btn" class="btn text-btn">Account</button>
+      <a href="#" class="nav-link" id="profile-link" data-target="profile" style="display:none;">Profile</a>
+      <a href="#" class="nav-link" data-target="cart">Cart (<span id="cart-count">0</span>)</a>
+    </div>
+  </nav>
+
+  <div id="login-modal" class="modal-overlay">
+    <div class="modal-content">
+      <span class="close-modal" id="close-login">&times;</span>
+      <h2>Client Login</h2>
+      <p class="subtitle">Access your personal account.</p>
+      <form id="login-form">
+        <input type="text" id="login-name" placeholder="Full Name" required>
+        <input type="email" id="login-email" placeholder="Email Address" required>
+        <input type="password" id="login-pass" placeholder="Password" required>
+        <button type="submit" class="btn primary-btn full-width">Sign In</button>
+      </form>
+    </div>
+  </div>
+
+  <main id="app-content">
+    
+    <section id="home" class="view-section active p-0">
+      <div class="carousel-container">
+        <div class="carousel-slide active" style="background-image: url('https://images.unsplash.com/photo-1500917293891-ef795e70e1f6?q=80&w=2000&auto=format&fit=crop');">
+          <div class="carousel-content">
+            <h1>The Resort Collection</h1>
+            <button class="btn secondary-btn filter-link" data-cat="promo" data-sub="new">Discover</button>
+          </div>
+        </div>
+        <div class="carousel-slide" style="background-image: url('https://images.unsplash.com/photo-1469334031218-e382a71b716b?q=80&w=2000&auto=format&fit=crop');">
+          <div class="carousel-content">
+            <h1>Effortless Elegance</h1>
+            <button class="btn secondary-btn filter-link" data-cat="ladies" data-sub="clothing">Shop Womenswear</button>
+          </div>
+        </div>
+        <div class="carousel-slide" style="background-image: url('https://images.unsplash.com/photo-1616486029423-aaa4789e8c9a?q=80&w=2000&auto=format&fit=crop');">
+          <div class="carousel-content">
+            <h1>NEXUS Maison</h1>
+            <button class="btn secondary-btn filter-link" data-cat="home" data-sub="all">Explore Home</button>
+          </div>
+        </div>
+        <button class="carousel-btn prev" onclick="moveSlide(-1)">&#10094;</button>
+        <button class="carousel-btn next" onclick="moveSlide(1)">&#10095;</button>
+      </div>
+
+      <div class="category-preview section-padding">
+        <div class="cat-card filter-link" data-cat="ladies" data-sub="clothing">
+          <img src="https://images.unsplash.com/photo-1532453288672-3a27e9be9efd?w=800&q=80" alt="Womenswear">
+          <div class="cat-title">Womenswear</div>
+        </div>
+        <div class="cat-card filter-link" data-cat="men" data-sub="clothing">
+          <img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?w=800&q=80" alt="Menswear">
+          <div class="cat-title">Menswear</div>
+        </div>
+        <div class="cat-card filter-link" data-cat="home" data-sub="all">
+          <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=800&q=80" alt="Maison">
+          <div class="cat-title">Maison</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="shop" class="view-section section-padding">
+      <div class="section-header">
+        <h2 id="shop-title">Collection</h2>
+      </div>
+      <div class="products-grid" id="product-list"></div>
+    </section>
+
+    <section id="detail" class="view-section section-padding">
+      <div class="detail-container" id="product-detail-view"></div>
+    </section>
+
+    <section id="cart" class="view-section section-padding">
+      <div class="section-header">
+        <h2>Shopping Bag</h2>
+      </div>
+      <div class="cart-container">
+        <div class="cart-items" id="cart-items-container"></div>
+        <div class="cart-summary">
+          <h3>Order Summary</h3>
+          <div class="summary-row">
+            <span>Subtotal</span>
+            <span id="cart-subtotal">₹0</span>
+          </div>
+          <div class="summary-row" style="font-size: 0.9rem; color: #666; border-bottom: 1px solid #ddd; padding-bottom: 1rem;">
+            <span>Complimentary Shipping</span>
+            <span>₹0</span>
+          </div>
+          <button id="checkout-btn" class="btn primary-btn full-width" style="margin-top: 1rem;">Proceed to Checkout</button>
+          <p id="checkout-msg" class="helper-text"></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="profile" class="view-section section-padding">
+      <div class="section-header">
+        <h2>My Account</h2>
+      </div>
+      <div class="profile-container">
+        <div class="profile-sidebar">
+          <div id="user-info"></div>
+          <button id="logout-btn" class="btn outline-btn full-width" style="margin-top: 2rem;">Sign Out</button>
+        </div>
+        <div class="orders-list" id="order-history-container">
+          <h3 style="margin-bottom: 1.5rem;">Order History</h3>
+          <div class="order-card">
+            <div class="order-header">
+              <span><strong>Order #NX-8821</strong></span>
+              <span>Delivered</span>
+            </div>
+            <p style="color: #666; margin-top: 0.5rem;">Total: ₹45,000</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="brand">N E X U S</div>
+      <div class="footer-links">
+        <a href="#">Client Services</a>
+        <a href="#">Boutiques</a>
+        <a href="#">Legal</a>
+      </div>
+      <p style="margin-top: 2rem; font-size: 0.8rem; color: #888;">© 2024 NEXUS India. Developed for educational purposes.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
